@@ -69,7 +69,7 @@ A cohesive open-source ecosystem built on ethical AI principles. Each project se
 
 | Project | Role in Ecosystem | Status |
 | :--- | :--- | :--- |
-| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core Validation Engine & Methodology | v0.5.66 Live — Runtime Currency |
+| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core Validation Engine & Methodology | v0.5.68 Live — Security Currency |
 | [**VerifiMind™ MCP Server**](https://github.com/creator35lwb-web/verifimind-mcp-server) | MCP Server for Multi-Model Validation | Self-Hosted |
 | **MACP Research Assistant** | Multi-Agent Research with Provenance Tracking | Public showcase retired (2026-09-10, security); repository archived |
 | [**YSense-AI-Attribution**](https://github.com/creator35lwb-web/YSense-AI-Attribution-Infrastructure) | Defensive Publication & Prior Art Infrastructure | Published |
@@ -79,9 +79,10 @@ A cohesive open-source ecosystem built on ethical AI principles. Each project se
 
 | Project | Role in Ecosystem | Status |
 | :--- | :--- | :--- |
-| [**GodelAI**](https://github.com/creator35lwb-web/godelai) | C-S-P Framework for AI Alignment | v2.0.0 (Zenodo) |
-| [**GodelAI-Lite**](https://github.com/creator35lwb-web/godelai-lite) | Memory-Augmented Inference for SLMs | Active |
-| [**RoleNoteAI**](https://github.com/creator35lwb-web/RoleNoteAI) | Smart AI Note Planner (Kotlin/Android) | Active |
+| **TAP** | Private local community development | Active development — started 1 Dec 2026 (private) |
+| [**GodelAI**](https://github.com/creator35lwb-web/godelai) | C-S-P Framework for AI Alignment | Inactive — v2.0.0 published (Zenodo); last updated Apr 2026 |
+| [**GodelAI-Lite**](https://github.com/creator35lwb-web/godelai-lite) | Memory-Augmented Inference for SLMs | Inactive — last updated May 2026 |
+| [**RoleNoteAI**](https://github.com/creator35lwb-web/RoleNoteAI) | Smart AI Note Planner (Kotlin/Android) | Inactive — last updated Jun 2026 |
 | [**MoatPillar**](https://github.com/creator35lwb-web/MoatPillar) (formerly MarketPulse) | Daily US & China Market Brief for Value Investors (n8n) — Source-Cited AI Commentary | Public beta (Oct 2026) — live on [Telegram](https://t.me/MoatPillar) |
 | [**SawitSenseMY**](https://github.com/creator35lwb-web/SawitSenseMY) | FFB/CPO Price Transparency for Malaysian Oil Palm Smallholders | [![SawitSense live version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcreator35lwb-web.github.io%2FSawitSenseMY%2Fversion.json&query=%24.version&label=live&prefix=v&color=2E7D32)](https://creator35lwb-web.github.io/SawitSenseMY/) EN · BM · 中文, prices checked every 2 hours |
 | [**NXS-Go**](https://github.com/creator35lwb-web/NXS-Go) | Abstract Strategy Game — Network Pressure & Isolation | v0.2 AI Arena — [playtesters welcome](https://github.com/creator35lwb-web/NXS-Go/blob/main/docs/HUMAN_PLAYTEST.md) |
@@ -90,7 +91,7 @@ A cohesive open-source ecosystem built on ethical AI principles. Each project se
 
 | Project | Role in Ecosystem | Status |
 | :--- | :--- | :--- |
-| [**LegacyEvolve**](https://github.com/creator35lwb-web/LegacyEvolve) | Legacy System Evolution Protocol (LEP) | Active |
+| [**LegacyEvolve**](https://github.com/creator35lwb-web/LegacyEvolve) | Legacy System Evolution Protocol (LEP) | Inactive — last updated Mar 2026 |
 | [**AgentOS**](https://github.com/creator35lwb-web/AgentOS) | AGI Trust Stack — Human-AI Collaboration Thesis | Architecture |
 | [**NaturalApp**](https://github.com/creator35lwb-web/NaturalApp) | Meta-Application Platform for Android | Concept |
 
@@ -144,9 +145,11 @@ Every agent seat is platform-portable; the roles and the protocol survive model 
 
 **VerifiMind-PEAS runs in production today** — a live MCP server anyone can connect to, free:
 
-- **Live server:** [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [/health](https://verifimind.ysenseai.org/health) · [/setup](https://verifimind.ysenseai.org/setup) — X-Z-CS RefleXion Trinity validation over Streamable HTTP (MCP protocol 2025-11-25)
-- **MCP Registry:** listed as `io.github.creator35lwb-web/verifimind-genesis` on the [official registry](https://registry.modelcontextprotocol.io/?q=verifimind) (latest package `3.43.0`)
-- **Latest release: [v0.5.66 "Runtime Currency"](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.66)** (18 October 2026) — five runtime pins (FastMCP, Starlette, FastAPI, uvicorn, cryptography) moved as one tested set; MCP protocol era `2026-07-28` unchanged; MCP Registry package `3.43.0`
+- **Live server:** [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [/health](https://verifimind.ysenseai.org/health) · [/setup](https://verifimind.ysenseai.org/setup) — X-Z-CS RefleXion Trinity validation over Streamable HTTP (MCP protocol `2026-07-28`)
+- **MCP Registry:** listed as `io.github.creator35lwb-web/verifimind-genesis` on the [official registry](https://registry.modelcontextprotocol.io/?q=verifimind) (latest package `3.45.0`)
+- **Latest release: [v0.5.68 "Security Currency"](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.68)** (5 November 2026). Authlib, joserfc and pydantic were moved to their fixed versions as one tested set, and the MCP Registry package is `3.45.0`.
+- **Since then, 1 December 2026:** when a Trinity check does not finish, the plain-language summary now says "Score unavailable" instead of showing a number. This fix shipped under the same version.
+- **v0.5.67 and v0.5.66** (October 2026): runtime currency (FastMCP, Starlette, FastAPI, uvicorn, cryptography), with each move tested as one set.
 - **v0.5.65 "Registration Date Amendment"** (15 October 2026) — the announced 20 October registration date was withdrawn because the account layer is not yet live; Terms v2.6 and Privacy Policy v2.7 now promise at least 14 days' notice before any registration requirement
 - **Protocol currency (v0.5.64):** FastMCP 4 / MCP SDK 2, serving protocol era `2026-07-28`
 - **Authentication foundation (v0.5.63):** a native OAuth 2.1 authorization layer shipped **dark** (off by default), so every anonymous tool stays anonymous
@@ -155,16 +158,17 @@ Every agent seat is platform-portable; the roles and the protocol survive model 
 - **Public evaluation dataset:** [verifimind-peas-eval](https://huggingface.co/datasets/YSenseAI/verifimind-peas-eval) — 100 labeled items across 5 domains ([DOI 10.5281/zenodo.21276884](https://doi.org/10.5281/zenodo.21276884))
 - **MACP v2.5 "Loop Engineering"** ratified and published ([DOI 10.5281/zenodo.21345820](https://doi.org/10.5281/zenodo.21345820)) — the protocol my FLYWHEEL TEAM builds with every day
 - **Wiki textbook & playbook:** 18 curated pages on the [project Wiki](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki) — architecture, methodology, public statements
-- **Evidence-first releases:** every deploy ships with exact-commit review chains, post-deploy live smoke receipts, and public truth conversion — the [CHANGELOG](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/CHANGELOG.md) and [SERVER_STATUS](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/SERVER_STATUS.md) are receipts, not marketing
-- **Current focus:** production reliability evidence and design-partner validation — we publish what we can prove, and label what we can't
+- **Evidence-first releases:** every deploy ships with exact-commit review chains, a recorded post-deploy verification, and public truth conversion — the [CHANGELOG](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/CHANGELOG.md) and [SERVER_STATUS](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/SERVER_STATUS.md) are receipts, not marketing
+- **Current path (December 2026):** VerifiMind stays live and free while I apply the same method, step by step, to a first local community project (TAP). The next milestone is independent feedback from people outside the team. We publish what we can prove, and label what we can't.
 
-**Across the ecosystem** (status as of October 2026):
+**Across the ecosystem** (status as of December 2026):
 
 | Project | Where it stands | How you can help |
 | :--- | :--- | :--- |
 | [**MoatPillar**](https://github.com/creator35lwb-web/MoatPillar) | Rebranded from MarketPulse and restarted as a public beta on 8 Oct 2026: fixed rules for the long-term reading (now for China too, from official valuation, bond and policy-rate sources), source-cited AI commentary for the short term, and a dashboard calendar of upcoming releases built from the official calendars. Daily US & China briefs on [Telegram](https://t.me/MoatPillar) and the [dashboard](https://creator35lwb-web.github.io/MoatPillar/); the public track record counts only calls graded under the beta rules | Follow the channel and [report issues](https://github.com/creator35lwb-web/MoatPillar/issues) |
 | [**SawitSenseMY**](https://github.com/creator35lwb-web/SawitSenseMY) | [Live web app](https://creator35lwb-web.github.io/SawitSenseMY/) ![SawitSense live version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcreator35lwb-web.github.io%2FSawitSenseMY%2Fversion.json&query=%24.version&label=live&prefix=v&color=2E7D32) — regional FFB prices (indicative since MPOB moved its reference price behind a login; method shown in-app), checked every 2 hours; English, Bahasa Malaysia and 简体中文; a "Latest from MPOB" card added from the first reader feedback, plus feedback form and Share button | Try the Fair Price Calculator, then use the in-app Feedback button or [Discussions](https://github.com/creator35lwb-web/SawitSenseMY/discussions) |
 | [**NXS-Go**](https://github.com/creator35lwb-web/NXS-Go) | v0.2 AI Arena experiments; open for human playtesting | Play a local best-of-3 and file a [playtest report](https://github.com/creator35lwb-web/NXS-Go/blob/main/docs/HUMAN_PLAYTEST.md) |
+| **TAP** | A private local community development project, in active development since 1 Dec 2026. Details will be shared once it is ready for public use | — |
 | **MACP Research Assistant** | Public showcase retired on 2026-09-10 over security concerns; repository archived, research kept private | — |
 
 ---
