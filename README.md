@@ -69,7 +69,7 @@ A cohesive open-source ecosystem built on ethical AI principles. Each project se
 
 | Project | Role in Ecosystem | Status |
 | :--- | :--- | :--- |
-| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core Validation Engine & Methodology | v0.5.68 Live — Security Currency |
+| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core validation server | v0.5.69 Live — First-Use Readiness. Sign-in is not launched |
 | [**VerifiMind™ MCP Server**](https://github.com/creator35lwb-web/verifimind-mcp-server) | MCP Server for Multi-Model Validation | Self-Hosted |
 | **MACP Research Assistant** | Multi-Agent Research with Provenance Tracking | Public showcase retired (2026-09-10, security); repository archived |
 | [**YSense-AI-Attribution**](https://github.com/creator35lwb-web/YSense-AI-Attribution-Infrastructure) | Defensive Publication & Prior Art Infrastructure | Published |
@@ -146,9 +146,9 @@ Every agent seat is platform-portable; the roles and the protocol survive model 
 **VerifiMind-PEAS runs in production today** — a live MCP server anyone can connect to, free:
 
 - **Live server:** [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [/health](https://verifimind.ysenseai.org/health) · [/setup](https://verifimind.ysenseai.org/setup) — X-Z-CS RefleXion Trinity validation over Streamable HTTP (MCP protocol `2026-07-28`)
-- **MCP Registry:** listed as `io.github.creator35lwb-web/verifimind-genesis` on the [official registry](https://registry.modelcontextprotocol.io/?q=verifimind) (latest package `3.45.0`)
-- **Latest release: [v0.5.68 "Security Currency"](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.68)** (5 November 2026). Authlib, joserfc and pydantic were moved to their fixed versions as one tested set, and the MCP Registry package is `3.45.0`.
-- **Since then, 1 December 2026:** when a Trinity check does not finish, the plain-language summary now says "Score unavailable" instead of showing a number. This fix shipped under the same version.
+- **MCP Registry:** listed as `io.github.creator35lwb-web/verifimind-genesis` on the [official registry](https://registry.modelcontextprotocol.io/?q=verifimind) (package `3.46.0` at the 2026-12-02 review)
+- **Latest release: [v0.5.69 "First-Use Readiness"](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.69)** (1 December 2026 UTC). The dated reading is the [current production status](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status) page, last reviewed 2026-12-02. If that page and `/health` disagree, `/health` wins.
+- **v0.5.68 "Security Currency"** (5 November 2026) is the previous release.
 - **v0.5.67 and v0.5.66** (October 2026): runtime currency (FastMCP, Starlette, FastAPI, uvicorn, cryptography), with each move tested as one set.
 - **v0.5.65 "Registration Date Amendment"** (15 October 2026) — the announced 20 October registration date was withdrawn because the account layer is not yet live; Terms v2.6 and Privacy Policy v2.7 now promise at least 14 days' notice before any registration requirement
 - **Protocol currency (v0.5.64):** FastMCP 4 / MCP SDK 2, serving protocol era `2026-07-28`
@@ -157,7 +157,7 @@ Every agent seat is platform-portable; the roles and the protocol survive model 
 - **Fail-closed by design:** when a hosted model response is incomplete, Trinity caps its recommendation and hands the decision back to a human — nothing is silently mocked
 - **Public evaluation dataset:** [verifimind-peas-eval](https://huggingface.co/datasets/YSenseAI/verifimind-peas-eval) — 100 labeled items across 5 domains ([DOI 10.5281/zenodo.21276884](https://doi.org/10.5281/zenodo.21276884))
 - **MACP v2.5 "Loop Engineering"** ratified and published ([DOI 10.5281/zenodo.21345820](https://doi.org/10.5281/zenodo.21345820)) — the protocol my FLYWHEEL TEAM builds with every day
-- **Wiki textbook & playbook:** 18 curated pages on the [project Wiki](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki) — architecture, methodology, public statements
+- **Wiki:** the [project wiki](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki) is the durable guide for this server. [YSenseAI](https://ysenseai.org) is the methodology home, not a second product launch.
 - **Evidence-first releases:** every deploy ships with exact-commit review chains, a recorded post-deploy verification, and public truth conversion — the [CHANGELOG](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/CHANGELOG.md) and [SERVER_STATUS](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/SERVER_STATUS.md) are receipts, not marketing
 - **Current path (December 2026):** VerifiMind stays live and free while I apply the same method, step by step, to a first local community project (TAP). The next milestone is independent feedback from people outside the team. We publish what we can prove, and label what we can't.
 
@@ -267,7 +267,9 @@ My commitment to open science and prior art. All core methodologies are publicly
 | :--- | :--- |
 | **Live MCP Server** | [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [connect guide](https://verifimind.ysenseai.org/setup) |
 | MCP Registry listing | [`io.github.creator35lwb-web/verifimind-genesis`](https://registry.modelcontextprotocol.io/?q=verifimind) |
-| Project Wiki (textbook & playbook) | [VerifiMind-PEAS Wiki](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki) |
+| Project Wiki | [VerifiMind-PEAS Wiki](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki) |
+| Current production status | [Pointer page, reviewed 2026-12-02](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status) |
+| Methodology home | [ysenseai.org](https://ysenseai.org) |
 | Landing Page | [verifimind.io](https://verifimind.io) |
 | GodelAI Website | [godelai.ysenseai.org](https://godelai.ysenseai.org) |
 | MACP v2.5 "Loop Engineering" (DOI) | [10.5281/zenodo.21345820](https://doi.org/10.5281/zenodo.21345820) |
