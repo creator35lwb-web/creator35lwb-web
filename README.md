@@ -69,7 +69,7 @@ A cohesive open-source ecosystem built on ethical AI principles. Each project se
 
 | Project | Role in Ecosystem | Status |
 | :--- | :--- | :--- |
-| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core validation server | v0.5.70 Live — Provider Data-Use Notice. Sign-in is not launched |
+| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core validation server | v0.5.71 live. All active tools are available without sign-in. |
 | [**VerifiMind™ MCP Server**](https://github.com/creator35lwb-web/verifimind-mcp-server) | MCP Server for Multi-Model Validation | Self-Hosted |
 | **MACP Research Assistant** | Multi-Agent Research with Provenance Tracking | Public showcase retired (2026-09-10, security); repository archived |
 | [**YSense-AI-Attribution**](https://github.com/creator35lwb-web/YSense-AI-Attribution-Infrastructure) | Defensive Publication & Prior Art Infrastructure | Published |
@@ -146,9 +146,10 @@ Every agent seat is platform-portable; the roles and the protocol survive model 
 **VerifiMind-PEAS runs in production today** — a live MCP server anyone can connect to, free:
 
 - **Live server:** [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [/health](https://verifimind.ysenseai.org/health) · [/setup](https://verifimind.ysenseai.org/setup) — X-Z-CS RefleXion Trinity validation over Streamable HTTP (MCP protocol `2026-07-28`)
-- **MCP Registry:** listed as `io.github.creator35lwb-web/verifimind-genesis` on the [official registry](https://registry.modelcontextprotocol.io/?q=verifimind) (package `3.47.0` at the 2026-12-04 review)
-- **Latest release: [v0.5.70 "Provider Data-Use Notice"](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.70)** (4 December 2026 UTC): Privacy Policy v2.8 and Terms v2.7 state how the hosted providers use what you send, and that BYOK applies stage by stage. The dated reading is the [current production status](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status) page, last reviewed 2026-12-04. If that page and `/health` disagree, `/health` wins.
-- **v0.5.69 "First-Use Readiness"** (1 December 2026) is the previous release, and **v0.5.68 "Security Currency"** (5 November 2026) the one before it.
+- **MCP Registry** lists `io.github.creator35lwb-web/verifimind-genesis` at package version `3.48.0`. [Official registry](https://registry.modelcontextprotocol.io/?q=verifimind)
+- **Latest release** is [v0.5.71 “Dependency Currency”](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.71), published 12 December 2026 UTC. It updates Authlib, FastMCP, the MCP SDK, FastAPI and Pydantic. For the running version and tool availability, see [live health](https://verifimind.ysenseai.org/health) and [current production status](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status).
+- **v0.5.70 “Provider Data-Use Notice”** (4 December 2026) documented how hosted providers use what you send and how bringing your own API key applies to each stage. [Privacy Policy v2.8](https://verifimind.ysenseai.org/privacy) · [Terms v2.7](https://verifimind.ysenseai.org/terms)
+- Earlier releases include **v0.5.69 “First-Use Readiness”** (1 December 2026) and **v0.5.68 “Security Currency”** (5 November 2026).
 - **v0.5.67 and v0.5.66** (October 2026): runtime currency (FastMCP, Starlette, FastAPI, uvicorn, cryptography), with each move tested as one set.
 - **v0.5.65 "Registration Date Amendment"** (15 October 2026) — the announced 20 October registration date was withdrawn because the account layer is not yet live; Terms v2.6 and Privacy Policy v2.7 promised at least 14 days' notice before any registration requirement, and the current Terms v2.7 and Privacy Policy v2.8 keep that promise
 - **Protocol currency (v0.5.64):** FastMCP 4 / MCP SDK 2, serving protocol era `2026-07-28`
@@ -268,7 +269,7 @@ My commitment to open science and prior art. All core methodologies are publicly
 | **Live MCP Server** | [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [connect guide](https://verifimind.ysenseai.org/setup) |
 | MCP Registry listing | [`io.github.creator35lwb-web/verifimind-genesis`](https://registry.modelcontextprotocol.io/?q=verifimind) |
 | Project Wiki | [VerifiMind-PEAS Wiki](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki) |
-| Current production status | [Pointer page, reviewed 2026-12-04](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status) |
+| Current production status | [Wiki status page](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status) |
 | Methodology home | [ysenseai.org](https://ysenseai.org) |
 | Landing Page | [verifimind.io](https://verifimind.io) |
 | GodelAI Website | [godelai.ysenseai.org](https://godelai.ysenseai.org) |
