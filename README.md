@@ -69,7 +69,7 @@ A cohesive open-source ecosystem built on ethical AI principles. Each project se
 
 | Project | Role in Ecosystem | Status |
 | :--- | :--- | :--- |
-| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core validation server | v0.5.72 live — BYOK Catalogue Refresh. Sign-in is not launched |
+| [**VerifiMind™ PEAS**](https://github.com/creator35lwb-web/VerifiMind-PEAS) | Core validation server | v0.5.73 live — HTTPS Redirect Fix. Sign-in is not launched |
 | [**VerifiMind™ MCP Server**](https://github.com/creator35lwb-web/verifimind-mcp-server) | MCP Server for Multi-Model Validation | Self-Hosted |
 | **MACP Research Assistant** | Multi-Agent Research with Provenance Tracking | Public showcase retired (2026-09-10, security); repository archived |
 | [**YSense-AI-Attribution**](https://github.com/creator35lwb-web/YSense-AI-Attribution-Infrastructure) | Defensive Publication & Prior Art Infrastructure | Published |
@@ -146,8 +146,9 @@ Every agent seat is platform-portable; the roles and the protocol survive model 
 **VerifiMind-PEAS runs in production today** — a live MCP server anyone can connect to, free:
 
 - **Live server:** [verifimind.ysenseai.org](https://verifimind.ysenseai.org) · [/health](https://verifimind.ysenseai.org/health) · [/setup](https://verifimind.ysenseai.org/setup) — X-Z-CS RefleXion Trinity validation over Streamable HTTP (MCP protocol `2026-07-28`)
-- **MCP Registry** lists `io.github.creator35lwb-web/verifimind-genesis` at package version `3.49.0`. [Official registry](https://registry.modelcontextprotocol.io/?q=verifimind)
-- **Latest release** is [v0.5.72 “BYOK Catalogue Refresh”](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.72), published 18 December 2026 UTC. Five retiring model names leave the advisory bring-your-own-key list. Hosted routing is unchanged. The running version is [live health](https://verifimind.ysenseai.org/health). The dated operational snapshot is [SERVER_STATUS.md](https://github.com/creator35lwb-web/VerifiMind-PEAS/blob/main/SERVER_STATUS.md). The [wiki status page](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status) was last reviewed 12 December 2026. If those disagree, `/health` wins.
+- **MCP Registry** lists `io.github.creator35lwb-web/verifimind-genesis` at package version `3.50.0`. [Official registry](https://registry.modelcontextprotocol.io/?q=verifimind)
+- **Latest release** is [v0.5.73 “HTTPS Redirect Fix”](https://github.com/creator35lwb-web/VerifiMind-PEAS/releases/tag/v0.5.73), published 18 December 2026 UTC. A client set to the address without the final slash now connects. The recommended address is `https://verifimind.ysenseai.org/mcp/`. Sign-in, hosted routing, models, and the policy pages are unchanged. The running version is [live health](https://verifimind.ysenseai.org/health). The dated reading is the [wiki status page](https://github.com/creator35lwb-web/VerifiMind-PEAS/wiki/Current-Production-Status), reviewed 18 December 2026. If that page and `/health` disagree, `/health` wins.
+- **v0.5.72 “BYOK Catalogue Refresh”** (18 December 2026) removed five retiring model names from the advisory bring-your-own-key list. Hosted routing was unchanged.
 - **v0.5.71 “Dependency Currency”** (12 December 2026) updated Authlib, FastMCP, the MCP SDK, FastAPI and Pydantic.
 - **v0.5.70 “Provider Data-Use Notice”** (4 December 2026) documented how hosted providers use what you send and how bringing your own API key applies to each stage. [Privacy Policy v2.8](https://verifimind.ysenseai.org/privacy) · [Terms v2.7](https://verifimind.ysenseai.org/terms)
 - Earlier releases include **v0.5.69 “First-Use Readiness”** (1 December 2026) and **v0.5.68 “Security Currency”** (5 November 2026).
