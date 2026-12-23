@@ -3,7 +3,7 @@
   <rect x="0.5" y="0.5" rx="4.5" width="299" height="192" fill="#141321" stroke="#e4e2e2" stroke-opacity="0.2"/>
   <text x="25" y="35" fill="#fe428e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="55" width="250" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="25.00" y="55" width="145.45" height="8" fill="#3572A5"/><rect x="170.45" y="55" width="68.61" height="8" fill="#DA5B0B"/><rect x="239.06" y="55" width="14.65" height="8" fill="#f1e05a"/><rect x="253.71" y="55" width="10.82" height="8" fill="#00B4AB"/><rect x="264.53" y="55" width="6.11" height="8" fill="#A97BFF"/><rect x="270.63" y="55" width="2.48" height="8" fill="#3D6117"/><rect x="273.12" y="55" width="0.97" height="8" fill="#89e051"/><rect x="274.08" y="55" width="0.92" height="8" fill="#e34c26"/></g>
+  <g clip-path="url(#bar)"><rect x="25.00" y="55" width="145.57" height="8" fill="#3572A5"/><rect x="170.57" y="55" width="68.53" height="8" fill="#DA5B0B"/><rect x="239.10" y="55" width="14.63" height="8" fill="#f1e05a"/><rect x="253.73" y="55" width="10.81" height="8" fill="#00B4AB"/><rect x="264.54" y="55" width="6.10" height="8" fill="#A97BFF"/><rect x="270.64" y="55" width="2.48" height="8" fill="#3D6117"/><rect x="273.12" y="55" width="0.96" height="8" fill="#89e051"/><rect x="274.08" y="55" width="0.92" height="8" fill="#e34c26"/></g>
   <circle cx="30" cy="84" r="5" fill="#3572A5"/><text x="40" y="88" fill="#a9fef7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11">Python 58.2%</text>
   <circle cx="160" cy="84" r="5" fill="#DA5B0B"/><text x="170" y="88" fill="#a9fef7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11">Jupyter Notebook 27.4%</text>
   <circle cx="30" cy="106" r="5" fill="#f1e05a"/><text x="40" y="110" fill="#a9fef7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11">JavaScript 5.9%</text>
@@ -12,5 +12,5 @@
   <circle cx="160" cy="128" r="5" fill="#3D6117"/><text x="170" y="132" fill="#a9fef7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11">TeX 1.0%</text>
   <circle cx="30" cy="150" r="5" fill="#89e051"/><text x="40" y="154" fill="#a9fef7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11">Shell 0.4%</text>
   <circle cx="160" cy="150" r="5" fill="#e34c26"/><text x="170" y="154" fill="#a9fef7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11">HTML 0.4%</text>
-  <text x="280" y="181" text-anchor="end" fill="#a9fef7" fill-opacity="0.55" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="10">Updated 2026-12-22 UTC</text>
+  <text x="280" y="181" text-anchor="end" fill="#a9fef7" fill-opacity="0.55" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="10">Updated 2026-12-23 UTC</text>
 </svg>
